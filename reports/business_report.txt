@@ -1,0 +1,24 @@
+
+AI DATA ANALYST COPILOT REPORT
+Generated on: 2026-04-05 15:05:16
+
+==================================================
+📊 KPI SUMMARY
+==================================================
+Overall Churn Rate: 68.3%
+High Risk Users: 745
+Top Subscription Plan: Free
+
+==================================================
+🚨 ANOMALY REPORT
+==================================================
+Low Login Users: 16
+Inactive Users: 558
+
+==================================================
+🧠 BUSINESS RECOMMENDATIONS
+==================================================
+1. Focus retention campaign on Free users.
+2. Re-engage 745 inactive users with offers.
+3. Investigate login drop users immediately.
+4. Improve onboarding funnel to reduce churn.
